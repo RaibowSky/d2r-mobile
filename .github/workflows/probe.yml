@@ -1,6 +1,6 @@
 name: iOS keyboard probe
 on:
-  push: { branches: [ios-keyboard-probe] }
+  workflow_dispatch:
 permissions: { contents: read }
 jobs:
   probe:
