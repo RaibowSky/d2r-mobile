@@ -1,0 +1,40 @@
+name: iOS keyboard probe
+on:
+  push: { branches: [ios-keyboard-probe] }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Boot simulator and generate project
+        run: |
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+          UDID=$(xcrun simctl list devices available -j | jq -r '[.devices|to_entries[]|select(.key|test("iOS-26"))|.value[]|select(.name=="iPhone 17")]|last|.udid')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          (command -v xcodegen || brew install xcodegen) >/dev/null
+          xcodegen generate -q
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
+          xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "zh_Hant-Zhuyin@sw=Zhuyin;hw=Automatic" "en_US@sw=QWERTY;hw=Automatic"
+          xcrun simctl spawn "$UDID" defaults write com.apple.keyboard.preferences DidShowContinuousPathIntroduction -bool true
+          xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
+      - name: Build
+        run: xcodebuild build-for-testing -quiet -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd
+      - name: Read the layout choices in Settings
+        run: |
+          xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd -resultBundlePath out/settings.xcresult -only-testing:ProbeUITests/ProbeUITests/testSettings > out-settings.log 2>&1 || true
+          grep -E "PROBE\||error|TEST" out-settings.log | head -200
+          xcrun simctl spawn "$UDID" defaults read -g AppleKeyboards
+      - name: Type on the keyboard
+        run: |
+          xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd -resultBundlePath out/keyboard.xcresult -only-testing:ProbeUITests/ProbeUITests/testKeyboard > out-keyboard.log 2>&1 || true
+          grep -E "PROBE\||error|TEST" out-keyboard.log | head -400
+      - name: Export screenshots
+        if: always()
+        run: |
+          for r in settings keyboard; do xcrun xcresulttool export attachments --path out/$r.xcresult --output-path shots/$r || true; done
+          find shots -name '*.png' | head -50
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: shots, retention-days: 7 }
