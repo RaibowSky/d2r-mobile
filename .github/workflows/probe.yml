@@ -17,24 +17,17 @@ jobs:
           (command -v xcodegen || brew install xcodegen) >/dev/null
           xcodegen generate -q
           xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
-          xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "zh_Hant-Zhuyin@sw=Zhuyin;hw=Automatic" "en_US@sw=QWERTY;hw=Automatic"
-          xcrun simctl spawn "$UDID" defaults write com.apple.keyboard.preferences DidShowContinuousPathIntroduction -bool true
-          xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
       - name: Build
         run: xcodebuild build-for-testing -quiet -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd
-      - name: Read the layout choices in Settings
+      - name: Add the keyboard in Settings, then type on it
         run: |
-          xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd -resultBundlePath out/settings.xcresult -only-testing:ProbeUITests/ProbeUITests/testSettings > out-settings.log 2>&1 || true
-          grep -E "PROBE\||error|TEST" out-settings.log | head -200
+          xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd -parallel-testing-enabled NO -resultBundlePath out/probe.xcresult > out.log 2>&1 || true
+          grep -E "PROBE\||error|Test Case|TEST" out.log || tail -50 out.log
           xcrun simctl spawn "$UDID" defaults read -g AppleKeyboards
-      - name: Type on the keyboard
-        run: |
-          xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination "id=$UDID" -derivedDataPath dd -resultBundlePath out/keyboard.xcresult -only-testing:ProbeUITests/ProbeUITests/testKeyboard > out-keyboard.log 2>&1 || true
-          grep -E "PROBE\||error|TEST" out-keyboard.log | head -400
       - name: Export screenshots
         if: always()
         run: |
-          for r in settings keyboard; do xcrun xcresulttool export attachments --path out/$r.xcresult --output-path shots/$r || true; done
+          for r in probe; do xcrun xcresulttool export attachments --path out/$r.xcresult --output-path shots/$r || true; done
           find shots -name '*.png' | head -50
       - uses: actions/upload-artifact@v4
         if: always()
