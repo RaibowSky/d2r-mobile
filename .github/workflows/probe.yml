@@ -4,8 +4,9 @@ on:
 permissions: { contents: read }
 jobs:
   probe:
-    runs-on: macos-26
-    timeout-minutes: 25
+    strategy: { fail-fast: false, matrix: { os: [macos-26, macos-26-intel] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Boot simulator and generate project
@@ -37,4 +38,4 @@ jobs:
           find shots -name '*.png' | head -50
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: shots, path: shots, retention-days: 7 }
+        with: { name: "shots-${{ matrix.os }}", path: shots, retention-days: 7 }
