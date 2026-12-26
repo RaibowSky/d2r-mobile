@@ -16,4 +16,5 @@ Black-box runs on the iPhone 17 simulator, iOS 26.5. Zhuyin – Dynamic was alre
 - The next two D1 runs failed in `setUp` as described above. No `DATA` line was produced.
 - D1 run 1: `今天` was not offered. The recorded bar was `金`, `近`, `進`, `僅`, `今`, `盡`, `ㄐㄧㄣ`, `緊`. That step was not saved as a screenshot. That run is kept in `round2.jsonl`.
 - A later D1 pass finished before the space-bar fix. It was discarded and is not in `round2.jsonl`. No D2, E, F, or G lines were recorded before the fix.
+- D1 run 2, after the space-bar fix: `今天` was chosen. The after-`今天` screenshot showed `的`, `是`, `晚上`, `在`, `我`, `早上`, `下午` on the bar. The recorded bar also included `有`, which sat beside the expand control. After the first Delete, the screenshot showed `天`, `年`, `日`, `晚`, `後`, `生`, `夜`, `個`, and a partial last item. The recorded bar was `天`, `年`, `日`, `晚`, `後`, `生`, `夜`, `個`, `年度`.
 - On the first-Delete screenshots for `你好嗎` and `覺得` in D1 run 1, the last recorded candidate (`想`, `旅`) was not visible beside the expand control. The other visible candidates matched the recorded bar.
