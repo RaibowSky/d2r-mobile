@@ -1,81 +1,276 @@
-run,kind,context,key,dx,dy,requested,typed,call
-1,slide,,ㄆ,dx15,dy0,ms50,ㄆ,call0.47
-1,slide,,ㄆ,dx15,dy0,ms100,ㄆ,call0.52
-1,slide,,ㄆ,dx15,dy0,ms200,ㄆ,call0.63
-1,slide,,ㄆ,dx15,dy0,ms500,ㄆ,call0.91
-1,slide,,ㄆ,dx25,dy0,ms50,ㄇ,call0.49
-1,slide,,ㄆ,dx25,dy0,ms100,ㄇ,call0.52
-1,slide,,ㄆ,dx25,dy0,ms200,ㄆ,call0.62
-1,slide,,ㄆ,dx25,dy0,ms500,ㄆ,call0.91
-1,slide,,ㄆ,dx35,dy0,ms50,ㄇ,call0.48
-1,slide,,ㄆ,dx35,dy0,ms100,ㄇ,call0.52
-1,slide,,ㄆ,dx35,dy0,ms200,ㄇ,call0.61
-1,slide,,ㄆ,dx35,dy0,ms500,ㄇ,call0.90
-1,slide,,ㄆ,dx50,dy0,ms50,ㄇ,call0.48
-1,slide,,ㄆ,dx50,dy0,ms100,ㄇ,call0.52
-1,slide,,ㄆ,dx50,dy0,ms200,ㄇ,call0.61
-1,slide,,ㄆ,dx50,dy0,ms500,ㄇ,call0.91
-1,slide,,ㄊ,dx0,dy15,ms50,ㄊ,call0.48
-1,slide,,ㄊ,dx0,dy15,ms100,ㄊ,call0.54
-1,slide,,ㄊ,dx0,dy15,ms200,ㄊ,call0.63
-1,slide,,ㄊ,dx0,dy15,ms500,ㄊ,call0.91
-1,slide,,ㄊ,dx0,dy25,ms50,ㄊ,call0.47
-1,slide,,ㄊ,dx0,dy25,ms100,ㄊ,call0.54
-1,slide,,ㄊ,dx0,dy25,ms200,ㄊ,call0.63
-1,slide,,ㄊ,dx0,dy25,ms500,ㄊ,call0.93
-1,slide,,ㄊ,dx0,dy35,ms50,ㄧ,call0.47
-1,slide,,ㄊ,dx0,dy35,ms100,ㄧ,call0.52
-1,slide,,ㄊ,dx0,dy35,ms200,ㄧ,call0.64
-1,slide,,ㄊ,dx0,dy35,ms500,ㄧ,call0.90
-1,slide,,ㄊ,dx0,dy50,ms50,ㄧ,call0.48
-1,slide,,ㄊ,dx0,dy50,ms100,ㄧ,call0.53
-1,slide,,ㄊ,dx0,dy50,ms200,ㄧ,call0.62
-1,slide,,ㄊ,dx0,dy50,ms500,ㄧ,call0.90
-1,slide,ㄅ,ㄡ,dx-15,dy0,ms50,ㄅ ㄡ,call0.47
-1,slide,ㄅ,ㄡ,dx-15,dy0,ms100,ㄅ ㄡ,call0.52
-1,slide,ㄅ,ㄡ,dx-15,dy0,ms200,ㄅ ㄡ,call0.62
-1,slide,ㄅ,ㄡ,dx-15,dy0,ms500,ㄅ ㄡ,call0.89
-1,slide,ㄅ,ㄡ,dx-25,dy0,ms50,ㄅㄠ,call0.47
-1,slide,ㄅ,ㄡ,dx-25,dy0,ms100,ㄅ ㄡ,call0.52
-1,slide,ㄅ,ㄡ,dx-25,dy0,ms200,ㄅ ㄡ,call0.62
-1,slide,ㄅ,ㄡ,dx-25,dy0,ms500,ㄅ ㄡ,call0.91
-1,slide,ㄅ,ㄡ,dx-35,dy0,ms50,ㄅㄠ,call0.48
-1,slide,ㄅ,ㄡ,dx-35,dy0,ms100,ㄅㄠ,call0.50
-1,slide,ㄅ,ㄡ,dx-35,dy0,ms200,ㄅㄠ,call0.60
-1,slide,ㄅ,ㄡ,dx-35,dy0,ms500,ㄅㄠ,call0.90
-1,slide,ㄅ,ㄡ,dx-50,dy0,ms50,ㄅㄠ,call0.46
-1,slide,ㄅ,ㄡ,dx-50,dy0,ms100,ㄅㄠ,call0.51
-1,slide,ㄅ,ㄡ,dx-50,dy0,ms200,ㄅㄠ,call0.61
-1,slide,ㄅ,ㄡ,dx-50,dy0,ms500,ㄅㄠ,call0.89
-1,slide,ㄅ,ㄠ,dx0,dy15,ms50,ㄅㄠ,call0.47
-1,slide,ㄅ,ㄠ,dx0,dy15,ms100,ㄅㄠ,call0.52
-1,slide,ㄅ,ㄠ,dx0,dy15,ms200,ㄅㄠ,call0.61
-1,slide,ㄅ,ㄠ,dx0,dy15,ms500,ㄅㄠ,call0.90
-1,slide,ㄅ,ㄠ,dx0,dy25,ms50,ㄅㄠ,call0.47
-1,slide,ㄅ,ㄠ,dx0,dy25,ms100,ㄅㄠ,call0.52
-1,slide,ㄅ,ㄠ,dx0,dy25,ms200,ㄅㄠ,call0.62
-1,slide,ㄅ,ㄠ,dx0,dy25,ms500,ㄅㄠ,call0.91
-1,slide,ㄅ,ㄠ,dx0,dy35,ms50,ㄅㄨ,call0.48
-1,slide,ㄅ,ㄠ,dx0,dy35,ms100,ㄅㄠ,call0.51
-1,slide,ㄅ,ㄠ,dx0,dy35,ms200,ㄅㄨ,call0.63
-1,slide,ㄅ,ㄠ,dx0,dy35,ms500,ㄅㄨ,call0.90
-1,slide,ㄅ,ㄠ,dx0,dy50,ms50,ㄅㄨ,call0.48
-1,slide,ㄅ,ㄠ,dx0,dy50,ms100,ㄅㄨ,call0.52
-1,slide,ㄅ,ㄠ,dx0,dy50,ms200,ㄅㄨ,call0.60
-1,slide,ㄅ,ㄠ,dx0,dy50,ms500,ㄅㄨ,call0.91
-1,slide,ㄒ,ㄩ,dx-15,dy0,ms50,ㄒ ㄩ,call0.48
-1,slide,ㄒ,ㄩ,dx-15,dy0,ms100,ㄒ ㄩ,call0.52
-1,slide,ㄒ,ㄩ,dx-15,dy0,ms200,ㄒ ㄩ,call0.61
-1,slide,ㄒ,ㄩ,dx-15,dy0,ms500,ㄒ ㄩ,call0.90
-1,slide,ㄒ,ㄩ,dx-25,dy0,ms50,ㄒ ㄨ,call0.46
-1,slide,ㄒ,ㄩ,dx-25,dy0,ms100,ㄒ ㄩ,call0.52
-1,slide,ㄒ,ㄩ,dx-25,dy0,ms200,ㄒ ㄩ,call0.62
-1,slide,ㄒ,ㄩ,dx-25,dy0,ms500,ㄒ ㄩ,call0.90
-1,slide,ㄒ,ㄩ,dx-35,dy0,ms50,ㄒ ㄨ,call0.46
-1,slide,ㄒ,ㄩ,dx-35,dy0,ms100,ㄒ ㄨ,call0.51
-1,slide,ㄒ,ㄩ,dx-35,dy0,ms200,ㄒ ㄨ,call0.62
-1,slide,ㄒ,ㄩ,dx-35,dy0,ms500,ㄒ ㄨ,call0.90
-1,slide,ㄒ,ㄩ,dx-50,dy0,ms50,ㄒ ㄨ,call0.47
-1,slide,ㄒ,ㄩ,dx-50,dy0,ms100,ㄒ ㄨ,call0.51
-1,slide,ㄒ,ㄩ,dx-50,dy0,ms200,ㄒ ㄨ,call0.61
-1,slide,ㄒ,ㄩ,dx-50,dy0,ms500,ㄒ ㄨ,call0.90
+run,data
+1,"slide,,ㄆ,dx15,dy0,ms50,ㄆ,call0.47"
+1,"slide,,ㄆ,dx15,dy0,ms100,ㄆ,call0.52"
+1,"slide,,ㄆ,dx15,dy0,ms200,ㄆ,call0.63"
+1,"slide,,ㄆ,dx15,dy0,ms500,ㄆ,call0.91"
+1,"slide,,ㄆ,dx25,dy0,ms50,ㄇ,call0.49"
+1,"slide,,ㄆ,dx25,dy0,ms100,ㄇ,call0.52"
+1,"slide,,ㄆ,dx25,dy0,ms200,ㄆ,call0.62"
+1,"slide,,ㄆ,dx25,dy0,ms500,ㄆ,call0.91"
+1,"slide,,ㄆ,dx35,dy0,ms50,ㄇ,call0.48"
+1,"slide,,ㄆ,dx35,dy0,ms100,ㄇ,call0.52"
+1,"slide,,ㄆ,dx35,dy0,ms200,ㄇ,call0.61"
+1,"slide,,ㄆ,dx35,dy0,ms500,ㄇ,call0.90"
+1,"slide,,ㄆ,dx50,dy0,ms50,ㄇ,call0.48"
+1,"slide,,ㄆ,dx50,dy0,ms100,ㄇ,call0.52"
+1,"slide,,ㄆ,dx50,dy0,ms200,ㄇ,call0.61"
+1,"slide,,ㄆ,dx50,dy0,ms500,ㄇ,call0.91"
+1,"slide,,ㄊ,dx0,dy15,ms50,ㄊ,call0.48"
+1,"slide,,ㄊ,dx0,dy15,ms100,ㄊ,call0.54"
+1,"slide,,ㄊ,dx0,dy15,ms200,ㄊ,call0.63"
+1,"slide,,ㄊ,dx0,dy15,ms500,ㄊ,call0.91"
+1,"slide,,ㄊ,dx0,dy25,ms50,ㄊ,call0.47"
+1,"slide,,ㄊ,dx0,dy25,ms100,ㄊ,call0.54"
+1,"slide,,ㄊ,dx0,dy25,ms200,ㄊ,call0.63"
+1,"slide,,ㄊ,dx0,dy25,ms500,ㄊ,call0.93"
+1,"slide,,ㄊ,dx0,dy35,ms50,ㄧ,call0.47"
+1,"slide,,ㄊ,dx0,dy35,ms100,ㄧ,call0.52"
+1,"slide,,ㄊ,dx0,dy35,ms200,ㄧ,call0.64"
+1,"slide,,ㄊ,dx0,dy35,ms500,ㄧ,call0.90"
+1,"slide,,ㄊ,dx0,dy50,ms50,ㄧ,call0.48"
+1,"slide,,ㄊ,dx0,dy50,ms100,ㄧ,call0.53"
+1,"slide,,ㄊ,dx0,dy50,ms200,ㄧ,call0.62"
+1,"slide,,ㄊ,dx0,dy50,ms500,ㄧ,call0.90"
+1,"slide,ㄅ,ㄡ,dx-15,dy0,ms50,ㄅ ㄡ,call0.47"
+1,"slide,ㄅ,ㄡ,dx-15,dy0,ms100,ㄅ ㄡ,call0.52"
+1,"slide,ㄅ,ㄡ,dx-15,dy0,ms200,ㄅ ㄡ,call0.62"
+1,"slide,ㄅ,ㄡ,dx-15,dy0,ms500,ㄅ ㄡ,call0.89"
+1,"slide,ㄅ,ㄡ,dx-25,dy0,ms50,ㄅㄠ,call0.47"
+1,"slide,ㄅ,ㄡ,dx-25,dy0,ms100,ㄅ ㄡ,call0.52"
+1,"slide,ㄅ,ㄡ,dx-25,dy0,ms200,ㄅ ㄡ,call0.62"
+1,"slide,ㄅ,ㄡ,dx-25,dy0,ms500,ㄅ ㄡ,call0.91"
+1,"slide,ㄅ,ㄡ,dx-35,dy0,ms50,ㄅㄠ,call0.48"
+1,"slide,ㄅ,ㄡ,dx-35,dy0,ms100,ㄅㄠ,call0.50"
+1,"slide,ㄅ,ㄡ,dx-35,dy0,ms200,ㄅㄠ,call0.60"
+1,"slide,ㄅ,ㄡ,dx-35,dy0,ms500,ㄅㄠ,call0.90"
+1,"slide,ㄅ,ㄡ,dx-50,dy0,ms50,ㄅㄠ,call0.46"
+1,"slide,ㄅ,ㄡ,dx-50,dy0,ms100,ㄅㄠ,call0.51"
+1,"slide,ㄅ,ㄡ,dx-50,dy0,ms200,ㄅㄠ,call0.61"
+1,"slide,ㄅ,ㄡ,dx-50,dy0,ms500,ㄅㄠ,call0.89"
+1,"slide,ㄅ,ㄠ,dx0,dy15,ms50,ㄅㄠ,call0.47"
+1,"slide,ㄅ,ㄠ,dx0,dy15,ms100,ㄅㄠ,call0.52"
+1,"slide,ㄅ,ㄠ,dx0,dy15,ms200,ㄅㄠ,call0.61"
+1,"slide,ㄅ,ㄠ,dx0,dy15,ms500,ㄅㄠ,call0.90"
+1,"slide,ㄅ,ㄠ,dx0,dy25,ms50,ㄅㄠ,call0.47"
+1,"slide,ㄅ,ㄠ,dx0,dy25,ms100,ㄅㄠ,call0.52"
+1,"slide,ㄅ,ㄠ,dx0,dy25,ms200,ㄅㄠ,call0.62"
+1,"slide,ㄅ,ㄠ,dx0,dy25,ms500,ㄅㄠ,call0.91"
+1,"slide,ㄅ,ㄠ,dx0,dy35,ms50,ㄅㄨ,call0.48"
+1,"slide,ㄅ,ㄠ,dx0,dy35,ms100,ㄅㄠ,call0.51"
+1,"slide,ㄅ,ㄠ,dx0,dy35,ms200,ㄅㄨ,call0.63"
+1,"slide,ㄅ,ㄠ,dx0,dy35,ms500,ㄅㄨ,call0.90"
+1,"slide,ㄅ,ㄠ,dx0,dy50,ms50,ㄅㄨ,call0.48"
+1,"slide,ㄅ,ㄠ,dx0,dy50,ms100,ㄅㄨ,call0.52"
+1,"slide,ㄅ,ㄠ,dx0,dy50,ms200,ㄅㄨ,call0.60"
+1,"slide,ㄅ,ㄠ,dx0,dy50,ms500,ㄅㄨ,call0.91"
+1,"slide,ㄒ,ㄩ,dx-15,dy0,ms50,ㄒ ㄩ,call0.48"
+1,"slide,ㄒ,ㄩ,dx-15,dy0,ms100,ㄒ ㄩ,call0.52"
+1,"slide,ㄒ,ㄩ,dx-15,dy0,ms200,ㄒ ㄩ,call0.61"
+1,"slide,ㄒ,ㄩ,dx-15,dy0,ms500,ㄒ ㄩ,call0.90"
+1,"slide,ㄒ,ㄩ,dx-25,dy0,ms50,ㄒ ㄨ,call0.46"
+1,"slide,ㄒ,ㄩ,dx-25,dy0,ms100,ㄒ ㄩ,call0.52"
+1,"slide,ㄒ,ㄩ,dx-25,dy0,ms200,ㄒ ㄩ,call0.62"
+1,"slide,ㄒ,ㄩ,dx-25,dy0,ms500,ㄒ ㄩ,call0.90"
+1,"slide,ㄒ,ㄩ,dx-35,dy0,ms50,ㄒ ㄨ,call0.46"
+1,"slide,ㄒ,ㄩ,dx-35,dy0,ms100,ㄒ ㄨ,call0.51"
+1,"slide,ㄒ,ㄩ,dx-35,dy0,ms200,ㄒ ㄨ,call0.62"
+1,"slide,ㄒ,ㄩ,dx-35,dy0,ms500,ㄒ ㄨ,call0.90"
+1,"slide,ㄒ,ㄩ,dx-50,dy0,ms50,ㄒ ㄨ,call0.47"
+1,"slide,ㄒ,ㄩ,dx-50,dy0,ms100,ㄒ ㄨ,call0.51"
+1,"slide,ㄒ,ㄩ,dx-50,dy0,ms200,ㄒ ㄨ,call0.61"
+1,"slide,ㄒ,ㄩ,dx-50,dy0,ms500,ㄒ ㄨ,call0.90"
+1,"border,h,,ㄅ,ㄆ,-15,ㄅ"
+1,"border,h,,ㄅ,ㄆ,-12,ㄅ"
+1,"border,h,,ㄅ,ㄆ,-9,ㄅ"
+1,"border,h,,ㄅ,ㄆ,-6,ㄅ"
+1,"border,h,,ㄅ,ㄆ,-3,ㄅ"
+1,"border,h,,ㄅ,ㄆ,0,ㄆ"
+1,"border,h,,ㄅ,ㄆ,3,ㄆ"
+1,"border,h,,ㄅ,ㄆ,6,ㄆ"
+1,"border,h,,ㄅ,ㄆ,9,ㄆ"
+1,"border,h,,ㄅ,ㄆ,12,ㄆ"
+1,"border,h,,ㄅ,ㄆ,15,ㄆ"
+1,"border,h,,ㄖ,ㄗ,-15,ㄖ"
+1,"border,h,,ㄖ,ㄗ,-12,ㄖ"
+1,"border,h,,ㄖ,ㄗ,-9,ㄖ"
+1,"border,h,,ㄖ,ㄗ,-6,ㄖ"
+1,"border,h,,ㄖ,ㄗ,-3,ㄖ"
+1,"border,h,,ㄖ,ㄗ,0,ㄗ"
+1,"border,h,,ㄖ,ㄗ,3,ㄗ"
+1,"border,h,,ㄖ,ㄗ,6,ㄗ"
+1,"border,h,,ㄖ,ㄗ,9,ㄗ"
+1,"border,h,,ㄖ,ㄗ,12,ㄗ"
+1,"border,h,,ㄖ,ㄗ,15,ㄗ"
+1,"border,v,,ㄉ,ㄑ,-15,ㄉ"
+1,"border,v,,ㄉ,ㄑ,-12,ㄉ"
+1,"border,v,,ㄉ,ㄑ,-9,ㄉ"
+1,"border,v,,ㄉ,ㄑ,-6,ㄉ"
+1,"border,v,,ㄉ,ㄑ,-3,ㄑ"
+1,"border,v,,ㄉ,ㄑ,0,ㄑ"
+1,"border,v,,ㄉ,ㄑ,3,ㄑ"
+1,"border,v,,ㄉ,ㄑ,6,ㄑ"
+1,"border,v,,ㄉ,ㄑ,9,ㄑ"
+1,"border,v,,ㄉ,ㄑ,12,ㄑ"
+1,"border,v,,ㄉ,ㄑ,15,ㄑ"
+1,"border,v,,ㄐ,ㄕ,-15,ㄐ"
+1,"border,v,,ㄐ,ㄕ,-12,ㄐ"
+1,"border,v,,ㄐ,ㄕ,-9,ㄐ"
+1,"border,v,,ㄐ,ㄕ,-6,ㄐ"
+1,"border,v,,ㄐ,ㄕ,-3,ㄕ"
+1,"border,v,,ㄐ,ㄕ,0,ㄕ"
+1,"border,v,,ㄐ,ㄕ,3,ㄕ"
+1,"border,v,,ㄐ,ㄕ,6,ㄕ"
+1,"border,v,,ㄐ,ㄕ,9,ㄕ"
+1,"border,v,,ㄐ,ㄕ,12,ㄕ"
+1,"border,v,,ㄐ,ㄕ,15,ㄕ"
+1,"border,h,ㄅ,ㄨ,ㄩ,-15,ㄅㄨ"
+1,"border,h,ㄅ,ㄨ,ㄩ,-12,ㄅㄨ"
+1,"border,h,ㄅ,ㄨ,ㄩ,-9,ㄅㄨ"
+1,"border,h,ㄅ,ㄨ,ㄩ,-6,ㄅㄨ"
+1,"border,h,ㄅ,ㄨ,ㄩ,-3,ㄅㄨ"
+1,"border,h,ㄅ,ㄨ,ㄩ,0,ㄅ ㄩ"
+1,"border,h,ㄅ,ㄨ,ㄩ,3,ㄅ ㄩ"
+1,"border,h,ㄅ,ㄨ,ㄩ,6,ㄅ ㄩ"
+1,"border,h,ㄅ,ㄨ,ㄩ,9,ㄅ ㄩ"
+1,"border,h,ㄅ,ㄨ,ㄩ,12,ㄅ ㄩ"
+1,"border,h,ㄅ,ㄨ,ㄩ,15,ㄅ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,-15,ㄐ ㄨ"
+1,"border,h,ㄐ,ㄨ,ㄩ,-12,ㄐ ㄨ"
+1,"border,h,ㄐ,ㄨ,ㄩ,-9,ㄐ ㄨ"
+1,"border,h,ㄐ,ㄨ,ㄩ,-6,ㄐ ㄨ"
+1,"border,h,ㄐ,ㄨ,ㄩ,-3,ㄐ ㄨ"
+1,"border,h,ㄐ,ㄨ,ㄩ,0,ㄐ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,3,ㄐ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,6,ㄐ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,9,ㄐ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,12,ㄐ ㄩ"
+1,"border,h,ㄐ,ㄨ,ㄩ,15,ㄐ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,-15,ㄌ ㄨ"
+1,"border,h,ㄌ,ㄨ,ㄩ,-12,ㄌ ㄨ"
+1,"border,h,ㄌ,ㄨ,ㄩ,-9,ㄌ ㄨ"
+1,"border,h,ㄌ,ㄨ,ㄩ,-6,ㄌ ㄨ"
+1,"border,h,ㄌ,ㄨ,ㄩ,-3,ㄌ ㄨ"
+1,"border,h,ㄌ,ㄨ,ㄩ,0,ㄌ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,3,ㄌ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,6,ㄌ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,9,ㄌ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,12,ㄌ ㄩ"
+1,"border,h,ㄌ,ㄨ,ㄩ,15,ㄌ ㄩ"
+1,"border,h,ㄅ,ㄧ,ㄨ,-15,ㄅ ㄧ"
+1,"border,h,ㄅ,ㄧ,ㄨ,-12,ㄅ ㄧ"
+1,"border,h,ㄅ,ㄧ,ㄨ,-9,ㄅ ㄧ"
+1,"border,h,ㄅ,ㄧ,ㄨ,-6,ㄅ ㄧ"
+1,"border,h,ㄅ,ㄧ,ㄨ,-3,ㄅ ㄧ"
+1,"border,h,ㄅ,ㄧ,ㄨ,0,ㄅㄨ"
+1,"border,h,ㄅ,ㄧ,ㄨ,3,ㄅㄨ"
+1,"border,h,ㄅ,ㄧ,ㄨ,6,ㄅㄨ"
+1,"border,h,ㄅ,ㄧ,ㄨ,9,ㄅㄨ"
+1,"border,h,ㄅ,ㄧ,ㄨ,12,ㄅㄨ"
+1,"border,h,ㄅ,ㄧ,ㄨ,15,ㄅㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,-15,ㄓ ㄧ"
+1,"border,h,ㄓ,ㄧ,ㄨ,-12,ㄓ ㄧ"
+1,"border,h,ㄓ,ㄧ,ㄨ,-9,ㄓ ㄧ"
+1,"border,h,ㄓ,ㄧ,ㄨ,-6,ㄓ ㄧ"
+1,"border,h,ㄓ,ㄧ,ㄨ,-3,ㄓ ㄧ"
+1,"border,h,ㄓ,ㄧ,ㄨ,0,ㄓ ㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,3,ㄓ ㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,6,ㄓ ㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,9,ㄓ ㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,12,ㄓ ㄨ"
+1,"border,h,ㄓ,ㄧ,ㄨ,15,ㄓ ㄨ"
+1,"border,v,ㄅ,ㄠ,ㄧ,-15,ㄅㄠ"
+1,"border,v,ㄅ,ㄠ,ㄧ,-12,ㄅㄠ"
+1,"border,v,ㄅ,ㄠ,ㄧ,-9,ㄅㄠ"
+1,"border,v,ㄅ,ㄠ,ㄧ,-6,ㄅㄠ"
+1,"border,v,ㄅ,ㄠ,ㄧ,-3,ㄅㄠ"
+1,"border,v,ㄅ,ㄠ,ㄧ,0,ㄅ ㄧ"
+1,"border,v,ㄅ,ㄠ,ㄧ,3,ㄅ ㄧ"
+1,"border,v,ㄅ,ㄠ,ㄧ,6,ㄅ ㄧ"
+1,"border,v,ㄅ,ㄠ,ㄧ,9,ㄅ ㄧ"
+1,"border,v,ㄅ,ㄠ,ㄧ,12,ㄅ ㄧ"
+1,"border,v,ㄅ,ㄠ,ㄧ,15,ㄅ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,-15,ㄓㄠ"
+1,"border,v,ㄓ,ㄠ,ㄧ,-12,ㄓㄠ"
+1,"border,v,ㄓ,ㄠ,ㄧ,-9,ㄓㄠ"
+1,"border,v,ㄓ,ㄠ,ㄧ,-6,ㄓㄠ"
+1,"border,v,ㄓ,ㄠ,ㄧ,-3,ㄓㄠ"
+1,"border,v,ㄓ,ㄠ,ㄧ,0,ㄓ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,3,ㄓ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,6,ㄓ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,9,ㄓ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,12,ㄓ ㄧ"
+1,"border,v,ㄓ,ㄠ,ㄧ,15,ㄓ ㄧ"
+1,"border,h,ㄅ,ㄚ,ㄛ,-15,ㄅㄚ"
+1,"border,h,ㄅ,ㄚ,ㄛ,-12,ㄅㄚ"
+1,"border,h,ㄅ,ㄚ,ㄛ,-9,ㄅㄚ"
+1,"border,h,ㄅ,ㄚ,ㄛ,-6,ㄅㄚ"
+1,"border,h,ㄅ,ㄚ,ㄛ,-3,ㄅㄚ"
+1,"border,h,ㄅ,ㄚ,ㄛ,0,ㄅㄛ"
+1,"border,h,ㄅ,ㄚ,ㄛ,3,ㄅㄛ"
+1,"border,h,ㄅ,ㄚ,ㄛ,6,ㄅㄛ"
+1,"border,h,ㄅ,ㄚ,ㄛ,9,ㄅㄛ"
+1,"border,h,ㄅ,ㄚ,ㄛ,12,ㄅㄛ"
+1,"border,h,ㄅ,ㄚ,ㄛ,15,ㄅㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,-15,ㄉㄚ"
+1,"border,h,ㄉ,ㄚ,ㄛ,-12,ㄉㄚ"
+1,"border,h,ㄉ,ㄚ,ㄛ,-9,ㄉㄚ"
+1,"border,h,ㄉ,ㄚ,ㄛ,-6,ㄉㄚ"
+1,"border,h,ㄉ,ㄚ,ㄛ,-3,ㄉㄚ"
+1,"border,h,ㄉ,ㄚ,ㄛ,0,ㄉ ㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,3,ㄉ ㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,6,ㄉ ㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,9,ㄉ ㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,12,ㄉ ㄛ"
+1,"border,h,ㄉ,ㄚ,ㄛ,15,ㄉ ㄛ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,-15,ㄅㄚˇ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,-12,ㄅㄚˇ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,-9,ㄅㄚˇ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,-6,ㄅㄚˇ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,-3,ㄅㄚˇ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,0,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,3,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,6,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,9,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,12,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˇ,ˋ,15,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,-15,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,-12,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,-9,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,-6,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,-3,ㄅㄚˋ"
+1,"border,h,ㄅㄚ,ˋ,˙,0,ㄅㄚ˙"
+1,"border,h,ㄅㄚ,ˋ,˙,3,ㄅㄚ˙"
+1,"border,h,ㄅㄚ,ˋ,˙,6,ㄅㄚ˙"
+1,"border,h,ㄅㄚ,ˋ,˙,9,ㄅㄚ˙"
+1,"border,h,ㄅㄚ,ˋ,˙,12,ㄅㄚ˙"
+1,"border,h,ㄅㄚ,ˋ,˙,15,ㄅㄚ˙"
+1,"gap,left of ㄢ,-40,ㄅ"
+1,"gap,left of ㄢ,-36,ㄅ"
+1,"gap,left of ㄢ,-32,ㄅ"
+1,"gap,left of ㄢ,-28,ㄅ"
+1,"gap,left of ㄢ,-24,ㄅㄢ"
+1,"gap,left of ㄢ,-20,ㄅㄢ"
+1,"gap,left of ㄢ,-16,ㄅㄢ"
+1,"gap,left of ㄢ,-12,ㄅㄢ"
+1,"gap,left of ㄢ,-8,ㄅㄢ"
+1,"gap,left of ㄢ,-4,ㄅㄢ"
+1,"gap,left of ㄢ,0,ㄅㄢ"
+1,"gap,left of ㄢ,4,ㄅㄢ"
+1,"gap,left of ˊ,-28,ㄅㄚ"
+1,"gap,left of ˊ,-24,ㄅㄚ"
+1,"gap,left of ˊ,-20,ㄅㄚ"
+1,"gap,left of ˊ,-16,ㄅㄚ"
+1,"gap,left of ˊ,-12,ㄅㄚ"
+1,"gap,left of ˊ,-8,ㄅㄚˊ"
+1,"gap,left of ˊ,-4,ㄅㄚˊ"
+1,"gap,left of ˊ,0,ㄅㄚˊ"
+1,"gap,left of ˊ,4,ㄅㄚˊ"
+1,"gap,right of ˙,-4,ㄅㄚ˙"
+1,"gap,right of ˙,0,ㄅㄚ˙"
+1,"gap,right of ˙,4,ㄅㄚ˙"
+1,"gap,right of ˙,8,ㄅ"
+1,"gap,right of ˙,12,ㄅ"
+1,"gap,right of ˙,16,ㄅ"
+1,"gap,right of ˙,20,ㄅ"
+1,"gap,right of ˙,24,ㄅ"
+1,"gap,right of ˙,28,ㄅ"

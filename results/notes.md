@@ -1,6 +1,6 @@
 # Zhuyin Dynamic probe — partial
 
-Partial results after drag calibration, key-centre taps, and the first `testA_slides` run. `testB` and `testC` are not in this push yet.
+Partial results after drag calibration, key-centre taps, the first `testA_slides` run, and the first `testB_borders` run. Second runs and `testC` are not in this push yet.
 
 ## Environment limits
 
@@ -34,6 +34,18 @@ Start and end points matched the requested coordinates. A requested 50 ms slide 
 Each letter and tone key that was tapped at its centre produced that key’s symbol. `ㄊ`, `ㄋ`, and `ㄩ` were confirmed with separate centre taps after the bulk snapshot skipped them. Space on the empty first page inserted a space. Space after `ㄅ` showed `ㄅˉ`. Delete cleared the field. The third-tone key showed `ˇ`.
 
 Some second-page taps left a separator between the initial and the next symbol, for example `ㄅ ㄡ`. `typed()` only removes the ASCII space, so that separator remains in the recorded text.
+
+## testB run 1
+
+195 border and gap lines are in `data.csv`. Run 2 has not been done yet.
+
+On run 1, every horizontal pair switched between step -3 and step 0. Step 0 is the midpoint of the two key frames. Vertical pairs `ㄉ`/`ㄑ` and `ㄐ`/`ㄕ` switched between step -6 and step -3, so the switch was 3 pt above that midpoint. Vertical `ㄠ`/`ㄧ` switched between -3 and 0.
+
+The same switch steps appeared for `ㄨ`/`ㄩ` after `ㄅ`, `ㄐ`, and `ㄌ`; for `ㄧ`/`ㄨ` after `ㄅ` and `ㄓ`; for `ㄠ`/`ㄧ` after `ㄅ` and `ㄓ`; and for `ㄚ`/`ㄛ` after `ㄅ` and `ㄉ`.
+
+Left of `ㄢ`, offsets -40 through -28 left the prefix `ㄅ` unchanged. Offsets -24 through +4 typed `ㄢ`.
+Left of `ˊ`, offsets -28 through -12 left `ㄅㄚ` unchanged. Offsets -8 through +4 typed `ˊ`.
+Right of `˙`, offsets -4 through +4 typed `˙`. Offsets +8 through +28 left `ㄅ`, which is what a delete of the unfinished `ㄅㄚ` would show. The delete key sits to the right of `˙`.
 
 ## testA run 1
 
