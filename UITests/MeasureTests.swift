@@ -21,6 +21,14 @@ final class MeasureTests: XCTestCase {
     func frames() -> [String: CGRect] {
         var out: [String: CGRect] = [:]
         for k in app.keyboards.keys.allElementsBoundByIndex where k.frame.width > 1 { out[k.label] = k.frame }
+        // The bulk key snapshot sometimes drops keys that are on screen. Look those up by label.
+        let wanted = ["ㄅ","ㄆ","ㄇ","ㄈ","ㄉ","ㄊ","ㄋ","ㄌ","ㄍ","ㄎ","ㄏ","ㄐ","ㄑ","ㄒ","ㄓ","ㄔ","ㄕ","ㄖ","ㄗ","ㄘ","ㄙ","ㄧ","ㄨ","ㄩ","ㄚ","ㄛ","ㄜ","ㄝ","ㄞ","ㄟ","ㄠ","ㄡ","ㄢ","ㄣ","ㄤ","ㄥ","ㄦ","ˊ","ˋ","˙","三聲、"," "]
+        for label in wanted where out[label] == nil {
+            let k = app.keyboards.keys[label]
+            if k.exists, k.frame.width > 1 { out[label] = k.frame }
+        }
+        // Observed accessibility label of the third-tone key is 三聲、, not ˇ.
+        if out["ˇ"] == nil, let tone = out["三聲、"] ?? out.first(where: { $0.key.hasPrefix("三聲") })?.value { out["ˇ"] = tone }
         return out
     }
     func point(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate { app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: x, dy: y)) }
@@ -40,7 +48,8 @@ final class MeasureTests: XCTestCase {
             for distance in [15, 25, 35, 50] as [CGFloat] {
                 for ms in [50, 100, 200, 500] as [CGFloat] {
                     clear(); prefix(context)
-                    let f = (context.isEmpty ? initial : final)[key]!, a = point(f.midX, f.midY), b = point(f.midX + d.dx * distance, f.midY + d.dy * distance)
+                    guard let f = (context.isEmpty ? initial : final)[key] else { data("slide", "missing", context, key); continue }
+                    let a = point(f.midX, f.midY), b = point(f.midX + d.dx * distance, f.midY + d.dy * distance)
                     let start = Date()
                     a.press(forDuration: 0.01, thenDragTo: b, withVelocity: XCUIGestureVelocity(distance / ms * 1000), thenHoldForDuration: 0)
                     data("slide", context, key, "dx\(Int(d.dx * distance))", "dy\(Int(d.dy * distance))", "ms\(Int(ms))", typed(), String(format: "call%.2f", Date().timeIntervalSince(start)))
@@ -74,7 +83,7 @@ final class MeasureTests: XCTestCase {
             }
         }
         // The empty space left of ㄢ and beside ˊ / ˙ on the second page.
-        let left = final["ㄢ"]!, mark = final["ˊ"]!, dot = final["˙"]!
+        guard let left = final["ㄢ"], let mark = final["ˊ"], let dot = final["˙"] else { data("gap", "missing", final.keys.sorted().joined(separator: "/")); return }
         for x in stride(from: left.minX - 40, through: left.minX + 4, by: 4) { clear(); prefix("ㄅ"); point(x, left.midY).tap(); data("gap", "left of ㄢ", Int(x - left.minX), typed()) }
         for x in stride(from: mark.minX - 28, through: mark.minX + 4, by: 4) { clear(); prefix("ㄅㄚ"); point(x, mark.midY).tap(); data("gap", "left of ˊ", Int(x - mark.minX), typed()) }
         for x in stride(from: dot.maxX - 4, through: dot.maxX + 28, by: 4) { clear(); prefix("ㄅㄚ"); point(x, dot.midY).tap(); data("gap", "right of ˙", Int(x - dot.maxX), typed()) }
@@ -93,7 +102,8 @@ final class MeasureTests: XCTestCase {
                 var first = true
                 for c in syllable {
                     let page = first ? initial : final, key = String(c)
-                    tap(page[key] ?? page.first { $0.key.hasPrefix("三聲") }!.value); first = false
+                    guard let frame = page[key] ?? page.first(where: { $0.key.hasPrefix("三聲") })?.value else { data("candidate", "missing-key", want, key); break }
+                    tap(frame); first = false
                 }
                 if let last = syllable.last, !"ˊˇˋ˙".contains(last) { tap(final[" "] ?? final[""] ?? app.keyboards.keys["space"].frame) } // first tone
             }

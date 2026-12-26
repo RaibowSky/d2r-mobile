@@ -1,0 +1,7 @@
+macOS: 26.6.2 (25G83)
+Xcode: Xcode 27.2 Build version 27B52 
+Requested: iPhone 17 simulator, iOS 26, Xcode 26.6
+Used: iPhone 17 simulator UDID 77C8E014-A447-4C52-9623-A0D77202DEDB, runtime iOS 26.5 (23F73)
+Xcode 26.6 is not installed on this Mac. Closest installed Xcode is 27.2 (27B52), used to build and run.
+ConnectHardwareKeyboard: 0
+Simulator keyboard: zh_Hant-Zhuyin@sw=ZhuyinDynamic

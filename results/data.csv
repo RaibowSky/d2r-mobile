@@ -1,0 +1,81 @@
+run,kind,context,key,dx,dy,requested,typed,call
+1,slide,,ㄆ,dx15,dy0,ms50,ㄆ,call0.47
+1,slide,,ㄆ,dx15,dy0,ms100,ㄆ,call0.52
+1,slide,,ㄆ,dx15,dy0,ms200,ㄆ,call0.63
+1,slide,,ㄆ,dx15,dy0,ms500,ㄆ,call0.91
+1,slide,,ㄆ,dx25,dy0,ms50,ㄇ,call0.49
+1,slide,,ㄆ,dx25,dy0,ms100,ㄇ,call0.52
+1,slide,,ㄆ,dx25,dy0,ms200,ㄆ,call0.62
+1,slide,,ㄆ,dx25,dy0,ms500,ㄆ,call0.91
+1,slide,,ㄆ,dx35,dy0,ms50,ㄇ,call0.48
+1,slide,,ㄆ,dx35,dy0,ms100,ㄇ,call0.52
+1,slide,,ㄆ,dx35,dy0,ms200,ㄇ,call0.61
+1,slide,,ㄆ,dx35,dy0,ms500,ㄇ,call0.90
+1,slide,,ㄆ,dx50,dy0,ms50,ㄇ,call0.48
+1,slide,,ㄆ,dx50,dy0,ms100,ㄇ,call0.52
+1,slide,,ㄆ,dx50,dy0,ms200,ㄇ,call0.61
+1,slide,,ㄆ,dx50,dy0,ms500,ㄇ,call0.91
+1,slide,,ㄊ,dx0,dy15,ms50,ㄊ,call0.48
+1,slide,,ㄊ,dx0,dy15,ms100,ㄊ,call0.54
+1,slide,,ㄊ,dx0,dy15,ms200,ㄊ,call0.63
+1,slide,,ㄊ,dx0,dy15,ms500,ㄊ,call0.91
+1,slide,,ㄊ,dx0,dy25,ms50,ㄊ,call0.47
+1,slide,,ㄊ,dx0,dy25,ms100,ㄊ,call0.54
+1,slide,,ㄊ,dx0,dy25,ms200,ㄊ,call0.63
+1,slide,,ㄊ,dx0,dy25,ms500,ㄊ,call0.93
+1,slide,,ㄊ,dx0,dy35,ms50,ㄧ,call0.47
+1,slide,,ㄊ,dx0,dy35,ms100,ㄧ,call0.52
+1,slide,,ㄊ,dx0,dy35,ms200,ㄧ,call0.64
+1,slide,,ㄊ,dx0,dy35,ms500,ㄧ,call0.90
+1,slide,,ㄊ,dx0,dy50,ms50,ㄧ,call0.48
+1,slide,,ㄊ,dx0,dy50,ms100,ㄧ,call0.53
+1,slide,,ㄊ,dx0,dy50,ms200,ㄧ,call0.62
+1,slide,,ㄊ,dx0,dy50,ms500,ㄧ,call0.90
+1,slide,ㄅ,ㄡ,dx-15,dy0,ms50,ㄅ ㄡ,call0.47
+1,slide,ㄅ,ㄡ,dx-15,dy0,ms100,ㄅ ㄡ,call0.52
+1,slide,ㄅ,ㄡ,dx-15,dy0,ms200,ㄅ ㄡ,call0.62
+1,slide,ㄅ,ㄡ,dx-15,dy0,ms500,ㄅ ㄡ,call0.89
+1,slide,ㄅ,ㄡ,dx-25,dy0,ms50,ㄅㄠ,call0.47
+1,slide,ㄅ,ㄡ,dx-25,dy0,ms100,ㄅ ㄡ,call0.52
+1,slide,ㄅ,ㄡ,dx-25,dy0,ms200,ㄅ ㄡ,call0.62
+1,slide,ㄅ,ㄡ,dx-25,dy0,ms500,ㄅ ㄡ,call0.91
+1,slide,ㄅ,ㄡ,dx-35,dy0,ms50,ㄅㄠ,call0.48
+1,slide,ㄅ,ㄡ,dx-35,dy0,ms100,ㄅㄠ,call0.50
+1,slide,ㄅ,ㄡ,dx-35,dy0,ms200,ㄅㄠ,call0.60
+1,slide,ㄅ,ㄡ,dx-35,dy0,ms500,ㄅㄠ,call0.90
+1,slide,ㄅ,ㄡ,dx-50,dy0,ms50,ㄅㄠ,call0.46
+1,slide,ㄅ,ㄡ,dx-50,dy0,ms100,ㄅㄠ,call0.51
+1,slide,ㄅ,ㄡ,dx-50,dy0,ms200,ㄅㄠ,call0.61
+1,slide,ㄅ,ㄡ,dx-50,dy0,ms500,ㄅㄠ,call0.89
+1,slide,ㄅ,ㄠ,dx0,dy15,ms50,ㄅㄠ,call0.47
+1,slide,ㄅ,ㄠ,dx0,dy15,ms100,ㄅㄠ,call0.52
+1,slide,ㄅ,ㄠ,dx0,dy15,ms200,ㄅㄠ,call0.61
+1,slide,ㄅ,ㄠ,dx0,dy15,ms500,ㄅㄠ,call0.90
+1,slide,ㄅ,ㄠ,dx0,dy25,ms50,ㄅㄠ,call0.47
+1,slide,ㄅ,ㄠ,dx0,dy25,ms100,ㄅㄠ,call0.52
+1,slide,ㄅ,ㄠ,dx0,dy25,ms200,ㄅㄠ,call0.62
+1,slide,ㄅ,ㄠ,dx0,dy25,ms500,ㄅㄠ,call0.91
+1,slide,ㄅ,ㄠ,dx0,dy35,ms50,ㄅㄨ,call0.48
+1,slide,ㄅ,ㄠ,dx0,dy35,ms100,ㄅㄠ,call0.51
+1,slide,ㄅ,ㄠ,dx0,dy35,ms200,ㄅㄨ,call0.63
+1,slide,ㄅ,ㄠ,dx0,dy35,ms500,ㄅㄨ,call0.90
+1,slide,ㄅ,ㄠ,dx0,dy50,ms50,ㄅㄨ,call0.48
+1,slide,ㄅ,ㄠ,dx0,dy50,ms100,ㄅㄨ,call0.52
+1,slide,ㄅ,ㄠ,dx0,dy50,ms200,ㄅㄨ,call0.60
+1,slide,ㄅ,ㄠ,dx0,dy50,ms500,ㄅㄨ,call0.91
+1,slide,ㄒ,ㄩ,dx-15,dy0,ms50,ㄒ ㄩ,call0.48
+1,slide,ㄒ,ㄩ,dx-15,dy0,ms100,ㄒ ㄩ,call0.52
+1,slide,ㄒ,ㄩ,dx-15,dy0,ms200,ㄒ ㄩ,call0.61
+1,slide,ㄒ,ㄩ,dx-15,dy0,ms500,ㄒ ㄩ,call0.90
+1,slide,ㄒ,ㄩ,dx-25,dy0,ms50,ㄒ ㄨ,call0.46
+1,slide,ㄒ,ㄩ,dx-25,dy0,ms100,ㄒ ㄩ,call0.52
+1,slide,ㄒ,ㄩ,dx-25,dy0,ms200,ㄒ ㄩ,call0.62
+1,slide,ㄒ,ㄩ,dx-25,dy0,ms500,ㄒ ㄩ,call0.90
+1,slide,ㄒ,ㄩ,dx-35,dy0,ms50,ㄒ ㄨ,call0.46
+1,slide,ㄒ,ㄩ,dx-35,dy0,ms100,ㄒ ㄨ,call0.51
+1,slide,ㄒ,ㄩ,dx-35,dy0,ms200,ㄒ ㄨ,call0.62
+1,slide,ㄒ,ㄩ,dx-35,dy0,ms500,ㄒ ㄨ,call0.90
+1,slide,ㄒ,ㄩ,dx-50,dy0,ms50,ㄒ ㄨ,call0.47
+1,slide,ㄒ,ㄩ,dx-50,dy0,ms100,ㄒ ㄨ,call0.51
+1,slide,ㄒ,ㄩ,dx-50,dy0,ms200,ㄒ ㄨ,call0.61
+1,slide,ㄒ,ㄩ,dx-50,dy0,ms500,ㄒ ㄨ,call0.90
