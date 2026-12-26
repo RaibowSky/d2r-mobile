@@ -48,8 +48,19 @@ struct TouchPad: UIViewRepresentable {
     func updateUIView(_ v: Pad, context: Context) {}
 }
 struct Editor: UIViewRepresentable {
-    final class Box: UIView {
+    final class Box: UIView, UITextViewDelegate {
         let text = UITextView()
+        /// "milliseconds:length" for every change since the last fill button.
+        let changes = UILabel()
+        private var began = 0.0
+        private let samples = [
+            ("plain", String(repeating: "今天天氣很好我們一起去公園散步然後回家吃飯", count: 6)),
+            ("punctuated", String(repeating: "今天天氣很好，我們去散步。你要來嗎？", count: 6)),
+            ("english", String(repeating: "we are going to the park today ", count: 5))]
+        func textViewDidChange(_ view: UITextView) {
+            if began == 0 { began = CACurrentMediaTime() }
+            changes.text = (changes.text ?? "") + "\(Int((CACurrentMediaTime() - began) * 1000)):\(view.text.count) "
+        }
         let clear = UIButton(type: .system)
         override init(frame: CGRect) {
             super.init(frame: frame)
@@ -63,11 +74,28 @@ struct Editor: UIViewRepresentable {
                 text.unmarkText(); text.text = ""; text.resignFirstResponder(); text.becomeFirstResponder()
             }, for: .touchUpInside)
             addSubview(text); addSubview(clear)
+            text.delegate = self
+            changes.accessibilityIdentifier = "changes"
+            changes.font = .systemFont(ofSize: 6)
+            addSubview(changes)
+            for (index, sample) in samples.enumerated() {
+                let button = UIButton(type: .system)
+                button.setTitle(sample.0, for: .normal)
+                button.accessibilityIdentifier = "fill-" + sample.0
+                button.frame = CGRect(x: 105 + index * 95, y: 0, width: 90, height: 44)
+                button.addAction(UIAction { [weak self] _ in
+                    guard let self else { return }
+                    text.unmarkText(); text.text = sample.1; text.selectedRange = NSRange(location: sample.1.utf16.count, length: 0)
+                    began = 0; changes.text = ""
+                }, for: .touchUpInside)
+                addSubview(button)
+            }
         }
         required init?(coder: NSCoder) { fatalError() }
         override func layoutSubviews() {
             clear.frame = CGRect(x: 0, y: 0, width: 100, height: 44)
             text.frame = CGRect(x: 0, y: 50, width: bounds.width, height: 200)
+            changes.frame = CGRect(x: 0, y: 252, width: bounds.width, height: 12)
         }
     }
     func makeUIView(context: Context) -> Box {
