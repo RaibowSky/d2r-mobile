@@ -12,3 +12,9 @@
 {"committedFirst":true,"reading":"ㄨㄢˇ ㄕㄤˋ","steps":["我ㄨㄢˇ ㄕㄤˋ","我ㄨㄢˇ ㄕㄤ","我ㄨㄢˇ ㄕ","我ㄨㄢˇ","我ㄨㄢ","我ㄨ","我",""],"test":"deleteWhileComposing","run":1}
 {"committedFirst":false,"reading":"ㄒㄩㄝˊ","steps":["ㄒㄩㄝˊ","ㄒㄩㄝ","ㄒ ㄩ","ㄒ",""],"test":"deleteWhileComposing","run":1}
 {"committedFirst":true,"reading":"ㄒㄩㄝˊ","steps":["我ㄒㄩㄝˊ","我ㄒㄩㄝ","我ㄒㄩ","我ㄒ","我",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":false,"reading":"ㄐㄧㄣ ㄊㄧㄢ","steps":["ㄐㄧㄣˉ ㄊㄧㄢˉ","ㄐㄧㄣˉ ㄊㄧㄢ","ㄐㄧㄣˉ ㄊㄧ","ㄐㄧㄣˉ ㄊ","ㄐㄧㄣˉ","ㄐㄧㄣ","ㄐㄧ","ㄐ",""],"test":"deleteWhileComposing","run":2}
+{"committedFirst":true,"reading":"ㄐㄧㄣ ㄊㄧㄢ","steps":["我ㄐㄧㄣˉ ㄊㄧㄢˉ","我ㄐㄧㄣˉ ㄊㄧㄢ","我ㄐㄧㄣˉ ㄊㄧ","我ㄐㄧㄣˉ ㄊ","我ㄐㄧㄣˉ","我ㄐㄧㄣ","我ㄐㄧ","我ㄐ","我",""],"test":"deleteWhileComposing","run":2}
+{"committedFirst":false,"reading":"ㄨㄢˇ ㄕㄤˋ","steps":["ㄨㄢˇ ㄕㄤˋ","ㄨㄢˇ ㄕㄤ","ㄨㄢˇ ㄕ","ㄨㄢˇ","ㄨ ㄢ","ㄨ",""],"test":"deleteWhileComposing","run":2}
+{"committedFirst":true,"reading":"ㄨㄢˇ ㄕㄤˋ","steps":["我ㄨㄢˇ ㄕㄤˋ","我ㄨㄢˇ ㄕㄤ","我ㄨㄢˇ ㄕ","我ㄨㄢˇ","我ㄨㄢ","我ㄨ","我",""],"test":"deleteWhileComposing","run":2}
+{"committedFirst":false,"reading":"ㄒㄩㄝˊ","steps":["ㄒㄩㄝˊ","ㄒㄩㄝ","ㄒ ㄩ","ㄒ",""],"test":"deleteWhileComposing","run":2}
+{"committedFirst":true,"reading":"ㄒㄩㄝˊ","steps":["我ㄒㄩㄝˊ","我ㄒㄩㄝ","我ㄒㄩ","我ㄒ","我",""],"test":"deleteWhileComposing","run":2}
