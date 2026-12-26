@@ -56,3 +56,11 @@
 {"bar":["我","你","他","我們","這","他們","有","是"],"candidates":["因為","因為他","音位","因","音","陰","殷"],"chosen":true,"test":"suggestions","text":"因為","word":"因為","run":1}
 {"bar":["你","的","💕","😘","這","我","看","這樣"],"candidates":["喜歡","😍","洗","喜","禧","璽","囍","徙"],"chosen":true,"test":"suggestions","text":"喜歡","word":"喜歡","run":1}
 {"bar":["的","人","有","經濟","是","人民","現在","政府"],"candidates":["台灣","🇹🇼","台灣人","臺灣","台","臺","檯"],"chosen":true,"test":"suggestions","text":"台灣","word":"台灣","run":1}
+{"bar":["今天晚上","今天","金","近","進","金田","僅"],"kind":"no tones","problem":"","symbols":"ㄐㄧㄣㄊㄧㄢㄨㄢㄕㄤ","test":"withoutTones","text":"ㄐㄧㄣ ㄊㄧㄢ ㄨㄢ ㄕㄤ","want":"今天晚上","run":1}
+{"bar":["截圖是","今天晚上","就","將","及","淨土"],"kind":"first symbols","problem":"","symbols":"ㄐㄊㄨㄕ","test":"withoutTones","text":"ㄐ ㄊㄨ ㄕ","want":"今天晚上","run":1}
+{"bar":["什麼時候","什麼事","市面上","說明書","什麼"],"kind":"first symbols","problem":"","symbols":"ㄕㄇㄕㄏ","test":"withoutTones","text":"ㄕ ㄇ ㄕ ㄏ","want":"什麼時候","run":1}
+{"bar":["我知道","我真的","為重點","文章","我","網站"],"kind":"first symbols","problem":"","symbols":"ㄨㄓㄉㄌ","test":"withoutTones","text":"ㄨ ㄓ ㄉ ㄌ","want":"我知道了","run":1}
+{"bar":["迷關係","沒有關係","迷宮","米國","米糕","米"],"kind":"first symbols","problem":"","symbols":"ㄇㄧㄍㄒ","test":"withoutTones","text":"ㄇㄧ ㄍ ㄒ","want":"沒有關係","run":1}
+{"bar":["什麼時候","什麼事","什麼","甚麼","什麽","身"],"kind":"no tones","problem":"","symbols":"ㄕㄣㄇㄜㄕㄏㄡ","test":"withoutTones","text":"ㄕㄣ ㄇㄜ ㄕ ㄏㄡ","want":"什麼時候","run":1}
+{"bar":["我知道了","我","握住","窩","握","沃","臥"],"kind":"no tones","problem":"","symbols":"ㄨㄛㄓㄉㄠㄌㄜ","test":"withoutTones","text":"ㄨㄛ ㄓ ㄉㄠ ㄌㄜ","want":"我知道了","run":1}
+{"bar":["吃飯了嗎","吃飯","重返","炒飯","吃","觸犯"],"kind":"no tones","problem":"","symbols":"ㄔㄈㄢㄌㄜㄇㄚ","test":"withoutTones","text":"ㄔ ㄈㄢ ㄌㄜ ㄇㄚ","want":"吃飯了嗎","run":1}
