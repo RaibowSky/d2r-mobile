@@ -6,3 +6,9 @@
 {"steps":[{"bar":["的","都","也","要","一起","在","是","家","就"],"text":"我們"},{"bar":["們","要","也","的","覺得","是","們的","國"],"text":"我"},{"bar":["我們","你","今天","覺得","我","這","那","他"],"text":""},{"bar":["我們","你","今天","覺得","我","這","那","他"],"text":""}],"test":"deleteAfterWord","word":"我們","run":2}
 {"steps":[{"bar":["我","哈","👋","你","啊","喔","哦","好","這"],"text":"你好嗎"},{"bar":["嗎","我","👋","請問","喜歡","可愛","了","想"],"text":"你好"},{"bar":["好","要","的","是","有","好嗎","們","自己"],"text":"你"},{"bar":["你","我們","今天","覺得","我","這","那","他"],"text":""}],"test":"deleteAfterWord","word":"你好嗎","run":2}
 {"steps":[{"bar":["自己","很","我","好","這","你","他","有點"],"text":"覺得"},{"bar":["得","醒","悟","民","青","民路","將","對","旅"],"text":"覺"},{"bar":["你","我們","覺得","今天","我","這","那","他"],"text":""},{"bar":["你","我們","覺得","今天","我","這","那","他"],"text":""}],"test":"deleteAfterWord","word":"覺得","run":2}
+{"committedFirst":false,"reading":"ㄐㄧㄣ ㄊㄧㄢ","steps":["ㄐㄧㄣˉ ㄊㄧㄢˉ","ㄐㄧㄣˉ ㄊㄧㄢ","ㄐㄧㄣˉ ㄊㄧ","ㄐㄧㄣˉ ㄊ","ㄐㄧㄣˉ","ㄐㄧㄣ","ㄐㄧ","ㄐ",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":true,"reading":"ㄐㄧㄣ ㄊㄧㄢ","steps":["我ㄐㄧㄣˉ ㄊㄧㄢˉ","我ㄐㄧㄣˉ ㄊㄧㄢ","我ㄐㄧㄣˉ ㄊㄧ","我ㄐㄧㄣˉ ㄊ","我ㄐㄧㄣˉ","我ㄐㄧㄣ","我ㄐㄧ","我ㄐ","我",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":false,"reading":"ㄨㄢˇ ㄕㄤˋ","steps":["ㄨㄢˇ ㄕㄤˋ","ㄨㄢˇ ㄕㄤ","ㄨㄢˇ ㄕ","ㄨㄢˇ","ㄨ ㄢ","ㄨ",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":true,"reading":"ㄨㄢˇ ㄕㄤˋ","steps":["我ㄨㄢˇ ㄕㄤˋ","我ㄨㄢˇ ㄕㄤ","我ㄨㄢˇ ㄕ","我ㄨㄢˇ","我ㄨㄢ","我ㄨ","我",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":false,"reading":"ㄒㄩㄝˊ","steps":["ㄒㄩㄝˊ","ㄒㄩㄝ","ㄒ ㄩ","ㄒ",""],"test":"deleteWhileComposing","run":1}
+{"committedFirst":true,"reading":"ㄒㄩㄝˊ","steps":["我ㄒㄩㄝˊ","我ㄒㄩㄝ","我ㄒㄩ","我ㄒ","我",""],"test":"deleteWhileComposing","run":1}
