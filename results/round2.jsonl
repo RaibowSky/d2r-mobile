@@ -64,3 +64,38 @@
 {"bar":["什麼時候","什麼事","什麼","甚麼","什麽","身"],"kind":"no tones","problem":"","symbols":"ㄕㄣㄇㄜㄕㄏㄡ","test":"withoutTones","text":"ㄕㄣ ㄇㄜ ㄕ ㄏㄡ","want":"什麼時候","run":1}
 {"bar":["我知道了","我","握住","窩","握","沃","臥"],"kind":"no tones","problem":"","symbols":"ㄨㄛㄓㄉㄠㄌㄜ","test":"withoutTones","text":"ㄨㄛ ㄓ ㄉㄠ ㄌㄜ","want":"我知道了","run":1}
 {"bar":["吃飯了嗎","吃飯","重返","炒飯","吃","觸犯"],"kind":"no tones","problem":"","symbols":"ㄔㄈㄢㄌㄜㄇㄚ","test":"withoutTones","text":"ㄔ ㄈㄢ ㄌㄜ ㄇㄚ","want":"吃飯了嗎","run":1}
+{"bar":["今天晚上要出去吃飯嗎","今天晚上","今天"],"right":true,"source":"everyday","test":"sentence","typed":"ㄐㄧㄣˉ ㄊㄧㄢˉ ㄨㄢˇ ㄕㄤˋ ㄧㄠˋ ㄔㄨˉ ㄑㄩˋ ㄔˉ ㄈㄢˋ ㄇㄚ˙","want":"今天晚上要出去吃飯嗎","run":1}
+{"bar":["我昨天買了兩件外套","我","婐","捰","婑"],"right":true,"source":"everyday","test":"sentence","typed":"ㄨㄛˇ ㄗㄨㄛˊ ㄊㄧㄢˉ ㄇㄞˇ ㄌㄜ˙ ㄌㄧㄤˇ ㄐㄧㄢˋ ㄨㄞˋ ㄊㄠˋ","want":"我昨天買了兩件外套","run":1}
+{"bar":["朋友在車站門口等我","朋友","彭","朋","鵬"],"right":true,"source":"everyday","test":"sentence","typed":"ㄆㄥˊ ㄧㄡˇ ㄗㄞˋ ㄔㄜˉ ㄓㄢˋ ㄇㄣˊ ㄎㄡˇ ㄉㄥˇ ㄨㄛˇ","want":"朋友在車站門口等我","run":1}
+{"bar":["小孩學會騎腳踏車了","小孩","小","曉","筱"],"right":true,"source":"everyday","test":"sentence","typed":"ㄒㄧㄠˇ ㄏㄞˊ ㄒㄩㄝˊ ㄏㄨㄟˋ ㄑㄧˊ ㄐㄧㄠˇ ㄊㄚˋ ㄔㄜˉ ㄌㄜ˙","want":"小孩學會騎腳踏車了","run":1}
+{"bar":["早餐買肉包跟熱豆漿","早餐","早","澡","棗"],"right":true,"source":"everyday","test":"sentence","typed":"ㄗㄠˇ ㄘㄢˉ ㄇㄞˇ ㄖㄡˋ ㄅㄠˉ ㄍㄣˉ ㄖㄜˋ ㄉㄡˋ ㄐㄧㄤˉ","want":"早餐買肉包跟熱豆漿","run":1}
+{"bar":["外面下雨出門帶把傘","外面","外","ㄨㄞˋㄇㄧㄢˋㄒㄧㄚˋㄩˇㄔㄨˉㄇㄣˊㄉㄞˋㄅㄚˇㄙㄢˇ"],"right":true,"source":"everyday","test":"sentence","typed":"ㄨㄞˋ ㄇㄧㄢˋ ㄒㄧㄚˋ ㄩˇ ㄔㄨˉ ㄇㄣˊ ㄉㄞˋ ㄅㄚˇ ㄙㄢˇ","want":"外面下雨出門帶把傘","run":1}
+{"bar":["女朋友四月過生日","女朋友","女","釹","籹"],"right":true,"source":"everyday","test":"sentence","typed":"ㄋㄩˇ ㄆㄥˊ ㄧㄡˇ ㄙˋ ㄩㄝˋ ㄍㄨㄛˋ ㄕㄥˉ ㄖˋ","want":"女朋友四月過生日","run":1}
+{"bar":["老闆的手機非常貴","老闆","老","佬","荖"],"right":true,"source":"everyday","test":"sentence","typed":"ㄌㄠˇ ㄅㄢˇ ㄉㄜ˙ ㄕㄡˇ ㄐㄧˉ ㄈㄟˉ ㄔㄤˊ ㄍㄨㄟˋ","want":"老闆的手機非常貴","run":1}
+{"bar":["草莓跟葡萄哪個便宜","草莓","草","艸","懆"],"right":true,"source":"everyday","test":"sentence","typed":"ㄘㄠˇ ㄇㄟˊ ㄍㄣˉ ㄆㄨˊ ㄊㄠˊ ㄋㄚˇ ㄍㄜ˙ ㄆㄧㄢˊ ㄧˊ","want":"草莓跟葡萄哪個便宜","run":1}
+{"bar":["公司附近有很多火鍋店","公司","公私","公"],"right":true,"source":"everyday","test":"sentence","typed":"ㄍㄨㄥˉ ㄙˉ ㄈㄨˋ ㄐㄧㄣˋ ㄧㄡˇ ㄏㄣˇ ㄉㄨㄛˉ ㄏㄨㄛˇ ㄍㄨㄛˉ ㄉㄧㄢˋ","want":"公司附近有很多火鍋店","run":1}
+{"bar":["週末打算去爬山","週末","週","周","州","洲"],"right":true,"source":"everyday","test":"sentence","typed":"ㄓㄡˉ ㄇㄛˋ ㄉㄚˇ ㄙㄨㄢˋ ㄑㄩˋ ㄆㄚˊ ㄕㄢˉ","want":"週末打算去爬山","run":1}
+{"bar":["電影票已經賣光了","電影票","電影","店","電"],"right":true,"source":"everyday","test":"sentence","typed":"ㄉㄧㄢˋ ㄧㄥˇ ㄆㄧㄠˋ ㄧˇ ㄐㄧㄥˉ ㄇㄞˋ ㄍㄨㄤˉ ㄌㄜ˙","want":"電影票已經賣光了","run":1}
+{"bar":["手機快要沒電了","手機","手","首","守","手跡"],"right":true,"source":"everyday","test":"sentence","typed":"ㄕㄡˇ ㄐㄧˉ ㄎㄨㄞˋ ㄧㄠˋ ㄇㄟˊ ㄉㄧㄢˋ ㄌㄜ˙","want":"手機快要沒電了","run":1}
+{"bar":["冰箱裡面還有牛奶","冰箱","冰","兵","氷"],"right":true,"source":"everyday","test":"sentence","typed":"ㄅㄧㄥˉ ㄒㄧㄤˉ ㄌㄧˇ ㄇㄧㄢˋ ㄏㄞˊ ㄧㄡˇ ㄋㄧㄡˊ ㄋㄞˇ","want":"冰箱裡面還有牛奶","run":1}
+{"bar":["明天下午三點開會","明天下午","明天","名"],"right":true,"source":"everyday","test":"sentence","typed":"ㄇㄧㄥˊ ㄊㄧㄢˉ ㄒㄧㄚˋ ㄨˇ ㄙㄢˉ ㄉㄧㄢˇ ㄎㄞˉ ㄏㄨㄟˋ","want":"明天下午三點開會","run":1}
+{"bar":["這家餐廳要先訂位","這","這家","浙","柘"],"right":true,"source":"everyday","test":"sentence","typed":"ㄓㄜˋ ㄐㄧㄚˉ ㄘㄢˉ ㄊㄧㄥˉ ㄧㄠˋ ㄒㄧㄢˉ ㄉㄧㄥˋ ㄨㄟˋ","want":"這家餐廳要先訂位","run":1}
+{"bar":["老師說下週要考試","老師","老","老施","佬"],"right":true,"source":"everyday","test":"sentence","typed":"ㄌㄠˇ ㄕˉ ㄕㄨㄛˉ ㄒㄧㄚˋ ㄓㄡˉ ㄧㄠˋ ㄎㄠˇ ㄕˋ","want":"老師說下週要考試","run":1}
+{"bar":["我想喝珍珠奶茶","我想","我","婐","捰","婑"],"right":true,"source":"everyday","test":"sentence","typed":"ㄨㄛˇ ㄒㄧㄤˇ ㄏㄜˉ ㄓㄣˉ ㄓㄨˉ ㄋㄞˇ ㄔㄚˊ","want":"我想喝珍珠奶茶","run":1}
+{"bar":["貓咪躲在床底下睡覺","貓咪","貓","猫","摸"],"right":true,"source":"everyday","test":"sentence","typed":"ㄇㄠˉ ㄇㄧˉ ㄉㄨㄛˇ ㄗㄞˋ ㄔㄨㄤˊ ㄉㄧˇ ㄒㄧㄚˋ ㄕㄨㄟˋ ㄐㄧㄠˋ","want":"貓咪躲在床底下睡覺","run":1}
+{"bar":["颱風天記得關窗戶","颱風","台","台風","臺"],"right":true,"source":"everyday","test":"sentence","typed":"ㄊㄞˊ ㄈㄥˉ ㄊㄧㄢˉ ㄐㄧˋ ㄉㄜˊ ㄍㄨㄢˉ ㄔㄨㄤˉ ㄏㄨˋ","want":"颱風天記得關窗戶","run":1}
+{"bar":["昨晚看球賽太晚睡","昨晚","昨","作","捽"],"right":true,"source":"everyday","test":"sentence","typed":"ㄗㄨㄛˊ ㄨㄢˇ ㄎㄢˋ ㄑㄧㄡˊ ㄙㄞˋ ㄊㄞˋ ㄨㄢˇ ㄕㄨㄟˋ","want":"昨晚看球賽太晚睡","run":1}
+{"bar":["捷運站旁邊有書店","捷運站","捷運","節","傑"],"right":true,"source":"everyday","test":"sentence","typed":"ㄐㄧㄝˊ ㄩㄣˋ ㄓㄢˋ ㄆㄤˊ ㄅㄧㄢˉ ㄧㄡˇ ㄕㄨˉ ㄉㄧㄢˋ","want":"捷運站旁邊有書店","run":1}
+{"bar":["週五晚上去唱歌","週五","週","周","州","洲"],"right":true,"source":"everyday","test":"sentence","typed":"ㄓㄡˉ ㄨˇ ㄨㄢˇ ㄕㄤˋ ㄑㄩˋ ㄔㄤˋ ㄍㄜˉ","want":"週五晚上去唱歌","run":1}
+{"bar":["快遞明天才會送到","快遞","快","塊","筷"],"right":true,"source":"everyday","test":"sentence","typed":"ㄎㄨㄞˋ ㄉㄧˋ ㄇㄧㄥˊ ㄊㄧㄢˉ ㄘㄞˊ ㄏㄨㄟˋ ㄙㄨㄥˋ ㄉㄠˋ","want":"快遞明天才會送到","run":1}
+{"bar":["夏天吃冰最幸福","夏天","下","夏","嚇","吓"],"right":true,"source":"everyday","test":"sentence","typed":"ㄒㄧㄚˋ ㄊㄧㄢˉ ㄔˉ ㄅㄧㄥˉ ㄗㄨㄟˋ ㄒㄧㄥˋ ㄈㄨˊ","want":"夏天吃冰最幸福","run":1}
+{"bar":["新衣服穿起來很好看","新衣服","新","心","新衣"],"right":true,"source":"everyday","test":"sentence","typed":"ㄒㄧㄣˉ ㄧˉ ㄈㄨˊ ㄔㄨㄢˉ ㄑㄧˇ ㄌㄞˊ ㄏㄣˇ ㄏㄠˇ ㄎㄢˋ","want":"新衣服穿起來很好看","run":1}
+{"bar":["隔壁鄰居養了兩隻狗","隔壁","格","隔","閣"],"right":true,"source":"everyday","test":"sentence","typed":"ㄍㄜˊ ㄅㄧˋ ㄌㄧㄣˊ ㄐㄩˉ ㄧㄤˇ ㄌㄜ˙ ㄌㄧㄤˇ ㄓˉ ㄍㄡˇ","want":"隔壁鄰居養了兩隻狗","run":1}
+{"bar":["今年過年放九天價","今年","金","今","津"],"right":false,"source":"everyday","test":"sentence","typed":"ㄐㄧㄣˉ ㄋㄧㄢˊ ㄍㄨㄛˋ ㄋㄧㄢˊ ㄈㄤˋ ㄐㄧㄡˇ ㄊㄧㄢˉ ㄐㄧㄚˋ","want":"今年過年放九天假","run":1}
+{"bar":["日本旅遊買了很多東西","日本旅遊","日本"],"right":true,"source":"everyday","test":"sentence","typed":"ㄖˋ ㄅㄣˇ ㄌㄩˇ ㄧㄡˊ ㄇㄞˇ ㄌㄜ˙ ㄏㄣˇ ㄉㄨㄛˉ ㄉㄨㄥˉ ㄒㄧˉ","want":"日本旅遊買了很多東西","run":1}
+{"bar":["我們約在咖啡廳見面","我們","我","婐","捰"],"right":true,"source":"everyday","test":"sentence","typed":"ㄨㄛˇ ㄇㄣ˙ ㄩㄝˉ ㄗㄞˋ ㄎㄚˉ ㄈㄟˉ ㄊㄧㄥˉ ㄐㄧㄢˋ ㄇㄧㄢˋ","want":"我們約在咖啡廳見面","run":1}
+{"bar":["我興奮的吃不下任何東西","我","婐","捰","婑"],"right":false,"source":"heldout","test":"sentence","typed":"ㄨㄛˇ ㄒㄧㄥˉ ㄈㄣˋ ㄉㄜ˙ ㄔˉ ㄅㄨˊ ㄒㄧㄚˋ ㄖㄣˋ ㄏㄜˊ ㄉㄨㄥˉ ㄒㄧˉ","want":"我興奮得吃不下任何東西","run":1}
+{"bar":["在台北就很不容易了","在","再","載","縡"],"right":true,"source":"heldout","test":"sentence","typed":"ㄗㄞˋ ㄊㄞˊ ㄅㄟˇ ㄐㄧㄡˋ ㄏㄣˇ ㄅㄨˊ ㄖㄨㄥˊ ㄧˋ ㄌㄜ˙","want":"在台北就很不容易了","run":1}
+{"bar":["所以我一言未發","所以","所","索","鎖","瑣"],"right":true,"source":"heldout","test":"sentence","typed":"ㄙㄨㄛˇ ㄧˇ ㄨㄛˇ ㄧˉ ㄧㄢˊ ㄨㄟˋ ㄈㄚˉ","want":"所以我一言未發","run":1}
+{"bar":["造成肌腱發炎或撕裂傷","造成","造","皂","躁"],"right":true,"source":"heldout","test":"sentence","typed":"ㄗㄠˋ ㄔㄥˊ ㄐㄧˉ ㄐㄧㄢˋ ㄈㄚˉ ㄧㄢˊ ㄏㄨㄛˋ ㄙˉ ㄌㄧㄝˋ ㄕㄤˉ","want":"造成肌腱發炎或撕裂傷","run":1}
+{"bar":["他是為程式設計師","她是為程式設計師","他是"],"right":false,"source":"heldout","test":"sentence","typed":"ㄊㄚˉ ㄕˋ ㄨㄟˋ ㄔㄥˊ ㄕˋ ㄕㄜˋ ㄐㄧˋ ㄕˉ","want":"她是位程式設計師","run":1}
