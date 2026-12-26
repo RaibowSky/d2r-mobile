@@ -6,8 +6,14 @@ final class SecondRoundTests: XCTestCase {
     private let kit = MeasureTests()
     private var app: XCUIApplication { kit.app }
     private var editor: XCUIElement { kit.editor }
+    /// Space-bar frame taken once on the second page during setUp. First tone taps this centre.
+    private var spaceFrame = CGRect.zero
 
-    override func setUp() { continueAfterFailure = true; kit.setUp() }
+    override func setUp() {
+        continueAfterFailure = true
+        kit.setUp()
+        spaceFrame = kit.final[" "] ?? kit.final[""] ?? .zero
+    }
 
     private func out(_ values: [String: Any]) {
         let json = try! JSONSerialization.data(withJSONObject: values, options: [.sortedKeys])
@@ -32,7 +38,9 @@ final class SecondRoundTests: XCTestCase {
         for syllable in reading.split(separator: " ") {
             var page = kit.initial
             for c in syllable { if let f = page[String(c)] { kit.tap(f) } else { out(["test": "missing-key", "key": String(c), "reading": reading]) }; page = kit.final }
-            if let last = syllable.last, !"ˊˇˋ˙".contains(last) { kit.tap(kit.final[" "] ?? app.keyboards.keys["space"].frame) }
+            if let last = syllable.last, !"ˊˇˋ˙".contains(last) {
+                if spaceFrame.width > 1 { kit.tap(spaceFrame) } else { out(["test": "missing-key", "key": "space", "reading": reading]) }
+            }
         }
     }
     /// Chooses `word` from the bar. False when it is not on screen.

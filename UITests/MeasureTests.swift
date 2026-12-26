@@ -29,6 +29,14 @@ final class MeasureTests: XCTestCase {
         }
         // Observed accessibility label of the third-tone key is 三聲、, not ˇ.
         if out["ˇ"] == nil, let tone = out["三聲、"] ?? out.first(where: { $0.key.hasPrefix("三聲") })?.value { out["ˇ"] = tone }
+        // Space is the first-tone key. Its label may be " " or "". Store the frame from identifier space.
+        if out[" "] == nil || out[""] == nil {
+            let space = app.keyboards.keys["space"]
+            if space.exists, space.frame.width > 1 {
+                out[" "] = space.frame
+                out[""] = space.frame
+            }
+        }
         return out
     }
     func point(_ x: CGFloat, _ y: CGFloat) -> XCUICoordinate { app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: x, dy: y)) }
