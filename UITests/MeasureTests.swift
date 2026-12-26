@@ -20,10 +20,10 @@ final class MeasureTests: XCTestCase {
     }
     func frames() -> [String: CGRect] {
         var out: [String: CGRect] = [:]
-        for k in app.keyboards.keys.allElementsBoundByIndex where k.frame.width > 1 { out[k.label] = k.frame }
-        // The bulk key snapshot sometimes drops keys that are on screen. Look those up by label.
+        // Bound-by-index key snapshots failed when the list shrank (index 29 missing after space).
+        // Look the keys this probe types up by label.
         let wanted = ["ㄅ","ㄆ","ㄇ","ㄈ","ㄉ","ㄊ","ㄋ","ㄌ","ㄍ","ㄎ","ㄏ","ㄐ","ㄑ","ㄒ","ㄓ","ㄔ","ㄕ","ㄖ","ㄗ","ㄘ","ㄙ","ㄧ","ㄨ","ㄩ","ㄚ","ㄛ","ㄜ","ㄝ","ㄞ","ㄟ","ㄠ","ㄡ","ㄢ","ㄣ","ㄤ","ㄥ","ㄦ","ˊ","ˋ","˙","三聲、"," "]
-        for label in wanted where out[label] == nil {
+        for label in wanted {
             let k = app.keyboards.keys[label]
             if k.exists, k.frame.width > 1 { out[label] = k.frame }
         }
