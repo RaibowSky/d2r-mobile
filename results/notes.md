@@ -1,6 +1,6 @@
 # Zhuyin Dynamic probe — partial
 
-Partial results after drag calibration, key-centre taps, the first `testA_slides` run, and the first `testB_borders` run. Second runs and `testC` are not in this push yet.
+Partial results after drag calibration, key-centre taps, the first `testA_slides` run, the first `testB_borders` run, and `testC_candidates`. Second runs of testA and testB are not in this push yet.
 
 ## Environment limits
 
@@ -46,6 +46,23 @@ The same switch steps appeared for `ㄨ`/`ㄩ` after `ㄅ`, `ㄐ`, and `ㄌ`; fo
 Left of `ㄢ`, offsets -40 through -28 left the prefix `ㄅ` unchanged. Offsets -24 through +4 typed `ㄢ`.
 Left of `ˊ`, offsets -28 through -12 left `ㄅㄚ` unchanged. Offsets -8 through +4 typed `ˊ`.
 Right of `˙`, offsets -4 through +4 typed `˙`. Offsets +8 through +28 left `ㄅ`, which is what a delete of the unfinished `ㄅㄚ` would show. The delete key sits to the right of `˙`.
+
+## testC candidates
+
+The first candidate cell, taken from the accessibility label before the comma, was:
+
+| sentence | first candidate |
+| --- | --- |
+| 今天晚上要一起吃飯嗎 | 今天晚上要一起吃飯嗎 |
+| 我大概再十分鐘就到了 | 我大概在十分鐘就到了 |
+| 這個週末你有空嗎 | 這個週末你有空嗎 |
+| 明天早上記得帶雨傘 | 明天早上記得帶雨傘 |
+| 我已經把錢轉給你了 | 我已經把錢轉給你了 |
+| 最近天氣變冷要多穿一點 | 最近天氣變冷要多穿一點 |
+| 可以幫我買一杯咖啡嗎 | 可以幫我買一杯咖啡嗎 |
+| 下班以後再打電話給你 | 下班以後再打電話給你 |
+
+Seven first candidates matched the sentence. For `我大概再十分鐘就到了`, the first candidate was `我大概在十分鐘就到了`. The editor still held the Zhuyin reading when the candidates were read; the candidate had not been committed. Screenshots of each candidate bar are in `screenshots/`.
 
 ## testA run 1
 
